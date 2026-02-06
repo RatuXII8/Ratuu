@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratu Tiara Febriany - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=DM+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    * {
+      scroll-behavior: smooth;
+    }
+    
+    .font-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    
+    .font-body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+    }
+    
+    .gradient-text {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .glass-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    .hero-gradient {
+      background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 25%, #f5f3ff 50%, #fce7f3 75%, #fff1f2 100%);
+    }
+    
+    .section-gradient {
+      background: linear-gradient(180deg, #ffffff 0%, #faf5ff 50%, #fdf2f8 100%);
+    }
+    
+    .progress-bar {
+      background: linear-gradient(90deg, #8b5cf6 0%, #d946ef 50%, #f472b6 100%);
+      border-radius: 999px;
+      transition: width 1s ease-out;
+    }
+    
+    .floating {
+      animation: floating 6s ease-in-out infinite;
+    }
+    
+    @keyframes floating {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .role-badge {
+      animation: pulse 2s ease-in-out infinite;
+    }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #8b5cf6, #d946ef);
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -27px;
+      top: 8px;
+      width: 12px;
+      height: 12px;
+      background: linear-gradient(135deg, #8b5cf6, #d946ef);
+      border-radius: 50%;
+      border: 3px solid white;
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+    }
+    
+    .project-card:hover .project-overlay {
+      opacity: 1;
+    }
+    
+    .project-card:hover img {
+      transform: scale(1.1);
+    }
+    
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #8b5cf6;
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #8b5cf6 0%, #d946ef 100%);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(139, 92, 246, 0.4);
+    }
+    
+    .skill-item:hover .skill-icon {
+      transform: rotate(10deg) scale(1.1);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body text-gray-800 overflow-auto">
+  <div class="w-full min-h-full" id="app-container"><!-- Navigation -->
+   <nav class="fixed top-0 left-0 right-0 z-50 glass-card shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16"><a href="#beranda" class="font-heading text-xl font-bold gradient-text">RTF</a>
+      <div class="hidden md:flex items-center space-x-8"><a href="#beranda" class="nav-link text-sm font-medium text-gray-700 hover:text-violet-600 transition-colors">Beranda</a> <a href="#biodata" class="nav-link text-sm font-medium text-gray-700 hover:text-violet-600 transition-colors">Biodata</a> <a href="#portofolio" class="nav-link text-sm font-medium text-gray-700 hover:text-violet-600 transition-colors">Portofolio</a> <a href="#skills" class="nav-link text-sm font-medium text-gray-700 hover:text-violet-600 transition-colors">Skills</a> <a href="#pengalaman" class="nav-link text-sm font-medium text-gray-700 hover:text-violet-600 transition-colors">Pengalaman</a> <a href="#pendidikan" class="nav-link text-sm font-medium text-gray-700 hover:text-violet-600 transition-colors">Pendidikan</a> <a href="#kontak" class="btn-primary text-white text-sm font-medium px-5 py-2 rounded-full">Kontak</a>
+      </div><button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-violet-50 transition-colors">
+       <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden glass-card border-t">
+     <div class="px-4 py-3 space-y-2"><a href="#beranda" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition-colors">Beranda</a> <a href="#biodata" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition-colors">Biodata</a> <a href="#portofolio" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition-colors">Portofolio</a> <a href="#skills" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition-colors">Skills</a> <a href="#pengalaman" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition-colors">Pengalaman</a> <a href="#pendidikan" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-violet-50 hover:text-violet-600 transition-colors">Pendidikan</a> <a href="#kontak" class="block px-3 py-2 rounded-lg text-violet-600 font-medium hover:bg-violet-50 transition-colors">Kontak</a>
+     </div>
+    </div>
+   </nav><!-- Hero / Presentasi Section -->
+   <section id="beranda" class="hero-gradient min-h-screen flex items-center pt-20 pb-16 relative overflow-hidden"><!-- Decorative Elements -->
+    <div class="absolute top-20 left-10 w-72 h-72 bg-violet-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 floating"></div>
+    <div class="absolute bottom-20 right-10 w-72 h-72 bg-pink-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 floating" style="animation-delay: 2s;"></div>
+    <div class="absolute top-40 right-1/4 w-48 h-48 bg-fuchsia-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 floating" style="animation-delay: 4s;"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+     <div class="grid lg:grid-cols-2 gap-12 items-center"><!-- Text Content -->
+      <div class="fade-in order-2 lg:order-1">
+       <p class="text-violet-600 font-medium mb-3 tracking-wider uppercase text-sm">✨ Selamat Datang</p>
+       <h1 id="hero-name" class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 leading-tight">Ratu Tiara<br><span class="gradient-text">Febriany</span></h1>
+       <p class="text-gray-500 mb-4">📍 Subang, 20 Februari 2008</p><!-- Role Badges -->
+       <div class="flex flex-wrap gap-2 mb-6"><span class="role-badge inline-flex items-center px-4 py-2 rounded-full text-sm font-medium bg-violet-100 text-violet-700"> 📚 Pelajar </span> <span class="role-badge inline-flex items-center px-4 py-2 rounded-full text-sm font-medium bg-pink-100 text-pink-700" style="animation-delay: 0.2s;"> 🎬 Editor Video </span> <span class="role-badge inline-flex items-center px-4 py-2 rounded-full text-sm font-medium bg-fuchsia-100 text-fuchsia-700" style="animation-delay: 0.4s;"> 🎤 Public Speaker </span> <span class="role-badge inline-flex items-center px-4 py-2 rounded-full text-sm font-medium bg-purple-100 text-purple-700" style="animation-delay: 0.6s;"> 🌍 Fasih Bahasa Inggris </span>
+       </div>
+       <p id="hero-intro" class="text-gray-600 text-lg leading-relaxed mb-8">Halo — saya Ratu Tiara Febriany, pelajar dari Subang yang gemar membaca, menulis, dan mendengarkan musik. Saya menekuni editing video dan public speaking, fasih berbahasa Inggris, serta sedang mempelajari bahasa China. Saya bercita-cita melanjutkan studi ke Universitas Pendidikan Indonesia (UPI) dan ingin menjadi pribadi yang bermanfaat bagi orang lain.</p>
+       <div class="flex flex-wrap gap-4"><a href="#portofolio" class="btn-primary inline-flex items-center px-8 py-3 rounded-full text-white font-semibold shadow-lg"> <span>Lihat Portofolio</span>
+         <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+         </svg></a> <a href="#kontak" class="inline-flex items-center px-8 py-3 rounded-full font-semibold border-2 border-violet-300 text-violet-700 hover:bg-violet-50 transition-all"> <span>Hubungi Saya</span>
+         <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+         </svg></a>
+       </div>
+      </div><!-- Profile Image -->
+      <div class="order-1 lg:order-2 flex justify-center">
+       <div class="relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-violet-400 via-fuchsia-400 to-pink-400 rounded-full blur-2xl opacity-30 scale-110"></div>
+        <div class="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-white shadow-2xl"><img src="https://i.ibb.co.com/5gXyZWPF/IMG-. 4.jpg" alt="Ratu Tiara Febriany" loading="lazy" class="w-full h-full object-cover" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #e879f9, #8b5cf6)'; this.alt='Profile Photo';">
+        </div><!-- Floating decorations -->
+        <div class="absolute -top-4 -right-4 w-16 h-16 bg-gradient-to-br from-yellow-300 to-orange-300 rounded-xl flex items-center justify-center shadow-lg floating" style="animation-delay: 1s;"><span class="text-2xl">✨</span>
+        </div>
+        <div class="absolute -bottom-2 -left-6 w-14 h-14 bg-gradient-to-br from-pink-300 to-rose-300 rounded-xl flex items-center justify-center shadow-lg floating" style="animation-delay: 3s;"><span class="text-xl">🎬</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Biodata Section -->
+   <section id="biodata" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-1 rounded-full bg-violet-100 text-violet-700 text-sm font-medium mb-4">Tentang Saya</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Biodata</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-violet-500 to-pink-500 mx-auto rounded-full"></div>
+     </div>
+     <div class="grid md:grid-cols-2 gap-8"><!-- Personal Info Card -->
+      <div class="glass-card rounded-3xl p-8 shadow-xl border border-violet-100">
+       <h3 class="font-heading text-xl font-bold text-gray-900 mb-6 flex items-center"><span class="w-10 h-10 rounded-xl bg-violet-100 flex items-center justify-center mr-3">👤</span> Informasi Pribadi</h3>
+       <div class="space-y-4">
+        <div class="flex items-center p-3 rounded-xl bg-gray-50 hover:bg-violet-50 transition-colors"><span class="w-8 h-8 rounded-lg bg-violet-100 flex items-center justify-center text-sm mr-3">📝</span>
+         <div>
+          <p class="text-xs text-gray-500 uppercase tracking-wider">Nama</p>
+          <p class="font-semibold text-gray-800">Ratu Tiara Febriany</p>
+         </div>
+        </div>
+        <div class="flex items-center p-3 rounded-xl bg-gray-50 hover:bg-violet-50 transition-colors"><span class="w-8 h-8 rounded-lg bg-pink-100 flex items-center justify-center text-sm mr-3">📅</span>
+         <div>
+          <p class="text-xs text-gray-500 uppercase tracking-wider">Tempat, Tanggal Lahir</p>
+          <p class="font-semibold text-gray-800">Subang, 20 Februari 2008</p>
+         </div>
+        </div>
+        <div class="flex items-center p-3 rounded-xl bg-gray-50 hover:bg-violet-50 transition-colors"><span class="w-8 h-8 rounded-lg bg-fuchsia-100 flex items-center justify-center text-sm mr-3">🎓</span>
+         <div>
+          <p class="text-xs text-gray-500 uppercase tracking-wider">Status</p>
+          <p class="font-semibold text-gray-800">Pelajar</p>
+         </div>
+        </div>
+        <div class="flex items-center p-3 rounded-xl bg-gray-50 hover:bg-violet-50 transition-colors"><span class="w-8 h-8 rounded-lg bg-purple-100 flex items-center justify-center text-sm mr-3">🌟</span>
+         <div>
+          <p class="text-xs text-gray-500 uppercase tracking-wider">Cita-cita</p>
+          <p id="biodata-cita" class="font-semibold text-gray-800">Menjadi pemilik perusahaan besar</p>
+         </div>
+        </div>
+       </div>
+      </div><!-- Hobbies Card -->
+      <div class="glass-card rounded-3xl p-8 shadow-xl border border-pink-100">
+       <h3 class="font-heading text-xl font-bold text-gray-900 mb-6 flex items-center"><span class="w-10 h-10 rounded-xl bg-pink-100 flex items-center justify-center mr-3">💝</span> Hobi &amp; Minat</h3>
+       <div class="grid grid-cols-1 gap-4">
+        <div class="group flex items-center p-4 rounded-2xl bg-gradient-to-r from-violet-50 to-pink-50 hover:from-violet-100 hover:to-pink-100 transition-all cursor-default">
+         <div class="w-14 h-14 rounded-2xl bg-white shadow-md flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+          📖
+         </div>
+         <div class="ml-4">
+          <p class="font-semibold text-gray-800">Membaca</p>
+          <p class="text-sm text-gray-500">Memperluas wawasan &amp; pengetahuan</p>
+         </div>
+        </div>
+        <div class="group flex items-center p-4 rounded-2xl bg-gradient-to-r from-pink-50 to-fuchsia-50 hover:from-pink-100 hover:to-fuchsia-100 transition-all cursor-default">
+         <div class="w-14 h-14 rounded-2xl bg-white shadow-md flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+          ✍️
+         </div>
+         <div class="ml-4">
+          <p class="font-semibold text-gray-800">Menulis</p>
+          <p class="text-sm text-gray-500">Mengekspresikan ide &amp; kreativitas</p>
+         </div>
+        </div>
+        <div class="group flex items-center p-4 rounded-2xl bg-gradient-to-r from-fuchsia-50 to-purple-50 hover:from-fuchsia-100 hover:to-purple-100 transition-all cursor-default">
+         <div class="w-14 h-14 rounded-2xl bg-white shadow-md flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+          🎵
+         </div>
+         <div class="ml-4">
+          <p class="font-semibold text-gray-800">Mendengarkan Musik</p>
+          <p class="text-sm text-gray-500">Menemukan inspirasi &amp; relaksasi</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Portfolio Section -->
+   <section id="portofolio" class="py-20 section-gradient">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="inline-block px-4 py-1 rounded-full bg-pink-100 text-pink-700 text-sm font-medium mb-4">Karya Saya</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Portofolio</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-violet-500 to-pink-500 mx-auto rounded-full"></div>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Project 1 -->
+      <div class="project-card group relative rounded-3xl overflow-hidden shadow-xl">
+       <div class="aspect-video bg-gray-100 relative overflow-hidden"><img src="https://i.ibb.co.com/zLZRf32/IMG-20260206-WA0019.jpg" alt="Pertunjukan Kabaret" loading="lazy" class="w-full h-full object-cover" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #db2777, #9333ea)'; this.alt='Foto Kabaret';">
+        <div class="project-overlay absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/50 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6"><span class="text-violet-300 text-sm font-medium mb-1">Sutradara &amp; Pengarah</span>
+         <h4 class="text-white font-heading text-xl font-bold mb-2">Pertunjukan Kabaret</h4>
+         <p class="text-gray-300 text-sm">Juara 2 Lomba Kabaret Tingkat Sekolah sebagai Sutradara.</p>
+        </div>
+       </div>
+       <div class="p-6 bg-white">
+        <div class="flex items-center gap-2 mb-3"><span class="px-3 py-1 rounded-full bg-violet-100 text-violet-700 text-xs font-medium">Fotografi</span> <span class="px-3 py-1 rounded-full bg-yellow-100 text-yellow-700 text-xs font-medium">🥈 Juara 2</span>
+        </div>
+        <h4 class="font-heading text-lg font-bold text-gray-900 mb-2">Pertunjukan Kabaret</h4>
+        <p class="text-gray-600 text-sm">Juara 2 Lomba Kabaret Tingkat Sekolah sebagai Sutradara.</p>
+       </div>
+      </div><!-- Project 2 -->
+      <div class="rounded-3xl overflow-hidden shadow-xl bg-white border border-blue-100 hover:shadow-2xl transition-shadow">
+       <div class="p-8 flex flex-col items-center text-center">
+        <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-blue-400 to-indigo-500 flex items-center justify-center mb-4 shadow-lg"><span class="text-4xl">🎤</span>
+        </div>
+        <div class="flex items-center gap-2 mb-4 flex-wrap justify-center"><span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">Public Speaking</span> <span class="px-3 py-1 rounded-full bg-yellow-100 text-yellow-700 text-xs font-medium">🏆 Best Speaker</span>
+        </div>
+        <h4 class="font-heading text-xl font-bold text-gray-900 mb-3">Pemenang Lomba Debat</h4>
+        <p class="text-gray-600 text-sm leading-relaxed">Meraih penghargaan pembicara terbaik dalam lomba debat tingkat sekolah dengan presentasi yang luar biasa.</p>
+       </div>
+      </div><!-- Project 3 -->
+      <div class="project-card group relative rounded-3xl overflow-hidden shadow-xl">
+       <div class="aspect-video bg-gray-100 relative overflow-hidden"><img src="https://i.ibb.co.com/hJ8rrD3m/IMG-20260206-WA0021.jpg" alt="Pekan Kreativitas Siswa" loading="lazy" class="w-full h-full object-cover" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #10b981, #14b8a6)'; this.alt='Dokumentasi OSIS';">
+        <div class="project-overlay absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/50 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6"><span class="text-emerald-300 text-sm font-medium mb-1">Videografer &amp; Editor</span>
+         <h4 class="text-white font-heading text-xl font-bold mb-2">Pekan Kreativitas Siswa</h4>
+         <p class="text-gray-300 text-sm">Dokumentasi acara puncak Pekan Kreativitas Siswa OSIS.</p>
+        </div>
+       </div>
+       <div class="p-6 bg-white">
+     
